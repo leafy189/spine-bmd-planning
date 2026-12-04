@@ -1,0 +1,30 @@
+case,reason
+sub-verse505_ct,No valid safe TT corridor for L3 Left
+sub-verse522_ct,No valid safe TT corridor for L5 Left
+sub-verse529_ct,Could not isolate Left pedicle ridge.
+sub-verse569_ct,No valid safe TT corridor for L5 Left
+sub-verse571_ct,No valid safe TT corridor for L5 Left
+sub-verse576_ct,Could not isolate Right pedicle ridge.
+sub-verse609_ct,No valid safe TT corridor for L5 Left
+sub-verse612_ct,No valid safe TT corridor for L1 Left
+sub-verse627_ct,No valid safe TT corridor for L3 Right
+sub-verse635_ct,Could not isolate Left pedicle ridge.
+sub-verse640_ct,"seg_error: could not broadcast input array from shape (83,87,0) into shape (83,87,18)"
+sub-verse645_ct,"seg_error: could not broadcast input array from shape (59,75,0) into shape (59,75,10)"
+sub-verse767_ct,"seg_error: could not broadcast input array from shape (67,79,0) into shape (67,79,12)"
+sub-verse814_ct,No valid safe TT corridor for L3 Left
+sub-verse816_ct,No valid safe TT corridor for L3 Left
+sub-verse508_dir-ax_ct,Could not isolate Left pedicle ridge.
+sub-verse531_ct,No valid safe TT corridor for L1 Left
+sub-verse547_ct,No valid safe TT corridor for L1 Right
+sub-verse549_ct,No valid safe TT corridor for L2 Left
+sub-verse559_ct,Could not isolate Left pedicle ridge.
+sub-verse573_ct,No valid safe TT corridor for L2 Left
+sub-verse598_ct,No valid safe TT corridor for L5 Left
+sub-verse601_ct,Could not isolate Left pedicle ridge.
+sub-verse603_ct,No valid safe TT corridor for L5 Left
+sub-verse606_ct,Could not isolate Left pedicle ridge.
+sub-verse615_ct,No valid safe TT corridor for L2 Left
+sub-verse618_ct,No valid safe TT corridor for L3 Left
+sub-verse705_ct,No valid safe TT corridor for L4 Left
+sub-verse757_ct,"seg_error: could not broadcast input array from shape (68,66,0) into shape (68,66,13)"

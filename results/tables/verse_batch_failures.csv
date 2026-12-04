@@ -1,0 +1,11 @@
+case,stage,reason
+sub-verse529_ct,v2_planning,"too many indices for array: array is 1-dimensional, but 2 were indexed"
+sub-verse569_ct,v2_planning,No valid safe candidate pool for L1 Right
+sub-verse576_ct,v2_planning,No valid safe candidate pool for L1 Right
+sub-verse580_ct,v2_planning,No valid safe candidate pool for L5 Right
+sub-verse609_ct,v2_planning,No valid safe candidate pool for L5 Left
+sub-verse627_ct,v2_planning,No valid safe candidate pool for L2 Right
+sub-verse635_ct,v2_planning,No valid safe candidate pool for L1 Left
+sub-verse643_ct,lumbar_filter,Incomplete L1-L5 coverage
+sub-verse805_ct,v2_planning,No valid safe candidate pool for L2 Right
+sub-verse814_ct,v2_planning,No valid safe candidate pool for L3 Left
