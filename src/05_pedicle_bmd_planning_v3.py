@@ -579,12 +579,19 @@ def render_tt_vs_cbt(
             clim=[100, 800],
             smooth_shading=True,
             show_scalar_bar=(col == 1),
-            scalar_bar_args={"title": "Local BMD (HU)", "vertical": True} if col == 1 else None,
+            scalar_bar_args={
+                "title": "Local BMD (HU)",
+                "vertical": True,
+                "position_x": 0.78,
+                "position_y": 0.22,
+                "height": 0.55,
+            } if col == 1 else None,
         )
         plotter.add_mesh(rod_l.merge(rod_r), color="#B0BEC5", metallic=0.75, roughness=0.25)
+        # Pure posterior (PA) view eliminates oblique foreshortening & rod overlap
         plotter.camera_position = "xz"
-        plotter.camera.azimuth = 142
-        plotter.camera.elevation = 16
+        plotter.camera.azimuth = 180
+        plotter.camera.elevation = 6
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     plotter.screenshot(str(out_png))
@@ -600,6 +607,7 @@ def main() -> None:
 
     t0 = time.perf_counter()
     ct_img = sitk.ReadImage(str(args.ct_path))
+    ct_cache = CTVolumeCache.from_sitk(ct_img)
     iso_spacing = 0.5
     tt_pools, cbt_pools = {}, {}
     vert_meshes, vertebrae = [], []
@@ -619,10 +627,10 @@ def main() -> None:
 
         for side in ("Left", "Right"):
             tt_pools[(vn, side)] = generate_v3_pool(
-                vn, side, "TT", mask_zyx, edt_zyx, origin_xyz, iso_spacing, ct_img
+                vn, side, "TT", mask_zyx, edt_zyx, origin_xyz, iso_spacing, ct_cache
             )
             cbt_pools[(vn, side)] = generate_v3_pool(
-                vn, side, "CBT", mask_zyx, edt_zyx, origin_xyz, iso_spacing, ct_img
+                vn, side, "CBT", mask_zyx, edt_zyx, origin_xyz, iso_spacing, ct_cache
             )
 
     default_tt = {
