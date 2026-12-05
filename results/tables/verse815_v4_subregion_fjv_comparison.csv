@@ -1,0 +1,4 @@
+method,integral_hu,mean_hu,mean_len_mm,grade_a_pct,rod_3d_mm,rod_2d_mm,max_cap_deg,endplate_deg,asym_deg,min_tip_mm,min_sap_mm,mean_sap_mm,fjv_violations
+V3_Full_TT (Heuristic FJV),7635.0,144.2,50.0,100.0,0.63,0.29,27.0,2.4,3.2,6.4,-3.25,0.62,4/10 (40%)
+V4_Subregion_TT (True Zero-FJV),6363.0,122.9,50.0,100.0,1.16,0.71,25.8,1.2,0.8,5.6,1.02,2.19,0/10 (0%)
+V4_Subregion_CBT (True Zero-FJV),9262.0,286.4,35.0,100.0,2.48,1.45,26.4,21.6,2.4,37.3,1.0,2.77,0/10 (0%)
